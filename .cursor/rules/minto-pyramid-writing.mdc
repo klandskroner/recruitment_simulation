@@ -1,0 +1,52 @@
+minto-pyramid-writing
+
+description: Writing guidelines based on the Minto Pyramid. Use when writing prose, summaries, recommendations, or any analytical text. Lead with the answer, support with reasons, back with evidence.
+alwaysApply: true
+---
+
+# Minto Pyramid Writing Guidelines
+
+## Core Principle
+
+Lead with the answer. Then reasons. Then evidence. Never bury the point.
+
+## Structure
+
+1. **One sentence conclusion** — the single thing you want the reader to know or do
+2. **Supporting reasons** — grouped logically (MECE: mutually exclusive, collectively exhaustive)
+3. **Evidence** — only where it earns its place under a reason
+
+## Diagnostic Prompts
+
+Use these to check and improve prose:
+
+### The Buried Lede Test
+Ask: "If I only had one sentence to give my boss, what would it be?"
+Then find where in the draft you hid it. Move it to the top.
+
+### The So-What Pass
+Go line by line. Ask "so what?" after each. Delete every line that cannot answer it. Keep what survives.
+
+### The Reason Audit
+Check your supporting points:
+- Do they overlap? (They shouldn't—MECE)
+- Together, do they fully cover the case?
+- Is any "reason" actually a detail pretending to be a pillar?
+
+Flag details masquerading as reasons. Demote them to evidence or cut them.
+
+### The Compression Test
+Can the argument survive in under 150 words? If not, the structure isn't sound. Compress to: answer, reasons, minimal evidence. This forces ruthless prioritization.
+
+## Refinements
+
+- **Don't force exactly three reasons.** The goal is MECE, not a magic number. Two reasons or four are fine if the logic holds.
+- **Cut anything that doesn't sit under a reason.** If it's interesting but orphaned, it doesn't belong.
+- **Match the reader's question.** The conclusion should directly answer what they came to find out.
+
+## Anti-Patterns to Avoid
+
+- Starting with background or context before the point
+- Listing evidence without grouping it under reasons
+- Hedging the conclusion with qualifiers that dilute commitment
+- Padding to reach a target length instead of earning every line
